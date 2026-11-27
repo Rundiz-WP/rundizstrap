@@ -213,6 +213,7 @@
                         ".img-src",
                         ".phpdoc",
                         ".phpunit*",
+                        ".vscode",
                         "assets-src",
                         "composer.*",
                         "inc/composer.*",
