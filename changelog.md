@@ -1,5 +1,12 @@
 # Change log
 
+## 0.0.5
+2026-12-25
+
+* Update Bootstrap 5.3.9
+* Update Bootstrap Icons 1.13.2
+* No more stop enqueue the RundizStrap Companion plugin's asset.
+
 ## 0.0.4
 2026-04-28
 
