@@ -3,7 +3,7 @@ Contributors: Vee W.
 Tags: one-column, two-columns, right-sidebar, translation-ready
 Requires at least: 6.1
 Tested up to: 6.9
-Stable tag: 0.0.4
+Stable tag: 0.0.5
 License: MIT
 License URI: https://opensource.org/licenses/MIT
 
@@ -16,9 +16,9 @@ Screenshots use a generated image (bird flame) by Grok AI ( https://grok.com/ ),
 The image used in a post screenshot is from https://wordpress.org/photos/photo/84869c4625/, licensed under CC0 ( https://creativecommons.org/publicdomain/zero/1.0/ ).
 
 == Description ==
-Based on the latest version of Bootstrap, it is a WordPress Full Site Editor (FSE) theme.
+Based on the latest version of Bootstrap 5, it is a WordPress Full Site Editor (FSE) theme.
 
-The concept is to keep it basic, minimal, and support most Bootstrap features.
+The concept is to keep it basic, minimal, and support most Bootstrap 5 features.
 
 This theme recommend plugin "rundizstrap-companion". You can download it from https://wordpress.org/plugins/rundizstrap-companion/ or https://github.com/Rundiz-WP/rundizstrap-companion
 
